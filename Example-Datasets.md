@@ -2,6 +2,7 @@ Here are some example public data sets that would be interesting to analyze with
 
 | #rows | #cols | type | Info |
 | ----- | ----- | ---- | -----|
+| 6030 | 93 | mixed | [GitHub Open Source Survey 2017](http://opensourcesurvey.org/2017/#data)
 | 1043 | 660918 | ? | [Human Genome Diversity Project](http://www.hagsc.org/hgdp/files.html)
 | 517K | varies | categorical, sparse binary | [Enron Emails](https://www.cs.cmu.edu/~./enron/)
 | 2.45M | 68 | categorical | [US Census (1990)](https://archive.ics.uci.edu/ml/datasets/US+Census+Data+%281990%29)
